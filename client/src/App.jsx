@@ -1,23 +1,46 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-import { SignedIn, SignedOut, SignInButton, UserButton } from '@clerk/clerk-react';
-
+import { Routes, Route, Navigate } from 'react-router-dom';
+import { SignedIn, SignedOut, SignIn, RedirectToSignIn } from '@clerk/clerk-react';
+import HomePage from './Pages/HomePage';
 
 function App() {
   return (
-    <>
-      <header>
-      <SignedOut>
-        <SignInButton />
-      </SignedOut>
-      <SignedIn>
-        <UserButton />
-      </SignedIn>
-    </header>
-    </>
-  )
+    <Routes>
+      {/* Public route → Sign in */}
+      <Route
+        path="/"
+        element={
+          <SignedIn>
+            <Navigate to="/home" />
+          </SignedIn>
+        }
+      />
+      
+      {/* Login page */}
+      <Route
+        path="/login"
+        element={
+          <SignedOut>
+            <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '100vh' }}>
+              <SignIn routing="path" path="/login" />
+            </div>
+          </SignedOut>
+        }
+      />
+
+      {/* Protected home page */}
+      <Route
+        path="/home"
+        element={
+          <SignedIn>
+            <HomePage />
+          </SignedIn>
+        }
+      />
+
+      {/* Catch-all → redirect to login */}
+      <Route path="*" element={<RedirectToSignIn />} />
+    </Routes>
+  );
 }
 
-export default App
+export default App;
