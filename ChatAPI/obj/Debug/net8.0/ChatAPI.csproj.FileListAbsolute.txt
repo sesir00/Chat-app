@@ -62,3 +62,9 @@ D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\NodaTime.dll
 D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\Sprache.dll
 D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 D:\Projects\Chat-app\ChatAPI\obj\Debug\net8.0\ChatAPI.sourcelink.json
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\DnsClient.dll
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\MongoDB.Bson.dll
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\MongoDB.Driver.dll
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\SharpCompress.dll
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\Snappier.dll
+D:\Projects\Chat-app\ChatAPI\bin\Debug\net8.0\ZstdSharp.dll
